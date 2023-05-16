@@ -11,3 +11,7 @@
 ## Log In
 
 ![Log In Wireframe](https://raw.githubusercontent.com/anwersaad0/Etsy-Clone/main/Wireframes/Screenshot%202023-05-16%20110406.png)
+
+## View Item
+
+![View Item Wireframe](https://raw.githubusercontent.com/anwersaad0/Etsy-Clone/main/Wireframes/Screenshot%202023-05-16%20111553.png)
