@@ -1,0 +1,13 @@
+# Wireframes
+
+## Styling Choices
+
+* Font Family: Arial, sans-serif
+
+## Sign Up
+
+![Sign Up Wireframe](https://raw.githubusercontent.com/anwersaad0/Etsy-Clone/main/Wireframes/Screenshot%202023-05-16%20110546.png)
+
+## Log In
+
+![Log In Wireframe](https://raw.githubusercontent.com/anwersaad0/Etsy-Clone/main/Wireframes/Screenshot%202023-05-16%20110406.png)
