@@ -56,3 +56,20 @@
 * Users should be allowed to delete their own item listings
   * When on a `/items/:id` or `/items/current` page
     * Users can delete listings they own through clicking a 'Delete' button
+
+## Reviews
+
+### Create Reviews
+* Users should be allowed to leave reviews for listings from other users
+  * While on the `/items/:id` page of an item owned by another user
+    * Users should be allowed to leave a review if they have not already done so
+
+### Viewing Reviews
+* Users should be able to see all the reviews for an item listing
+  * While on any `/items/:id` page
+    * Users may see reviews for an item left by other users as well as their own reviews if they exist
+
+### Deleting Reviews
+* Users should have the option to delete a review they left for a specific item
+  * While on another user's `/items/:id` page
+    * Users should be able to click a 'Delete' button tied to their review of that item listing
