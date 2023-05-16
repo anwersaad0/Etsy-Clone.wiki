@@ -15,3 +15,7 @@
 ## View Item
 
 ![View Item Wireframe](https://raw.githubusercontent.com/anwersaad0/Etsy-Clone/main/Wireframes/Screenshot%202023-05-16%20111553.png)
+
+## View Review
+- Will be below the wireframe for items in an item page
+![View Review Wireframe](https://raw.githubusercontent.com/anwersaad0/Etsy-Clone/main/Wireframes/Screenshot%202023-05-16%20124054.png)
